@@ -8,8 +8,8 @@ Functionality of the language is very limited for now, because I just started wo
 
 Here's an example of calculating fibonacci numbers with it:
 
-  `1 #!/usr/bin/lnx
-  2 
+    `1 #!/usr/bin/lnx
+    2 
   3 var a: Int = 0
   4 var b: Int = 1
   5 var c: Int
