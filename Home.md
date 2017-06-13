@@ -8,7 +8,7 @@ Functionality of the language is very limited for now, because I just started wo
 
 Here's an example of calculating fibonacci numbers with it:
 
-  1 #!/usr/bin/lnx
+  `1 #!/usr/bin/lnx
   2 
   3 var a: Int = 0
   4 var b: Int = 1
@@ -23,7 +23,7 @@ Here's an example of calculating fibonacci numbers with it:
  13     b = c
  14 end loop
  15 
- 16 println
+ 16 println`
 
 Oh, and one more thing... It's just a hobby, won’t be big and professional like python ;)
 
