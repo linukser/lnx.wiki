@@ -8,22 +8,22 @@ Functionality of the language is very limited for now, because I just started wo
 
 Here's an example of calculating fibonacci numbers with it:
 
-    1 #!/usr/bin/lnx
-    2 
-    3 var a: Int = 0
-    4 var b: Int = 1
-    5 var c: Int
-    6 
-    7 print "$(a) $(b) "
-    8 
-    9 loop 20
-   10     c = a + b
-   11     print "$(c) "
-   12     a = b
-   13     b = c
-   14 end loop
-   15 
-   16 println
+    #!/usr/bin/lnx
+    
+    var a: Int = 0
+    var b: Int = 1
+    var c: Int
+     
+    print "$(a) $(b) "
+     
+    loop 20
+        c = a + b
+        print "$(c) "
+        a = b
+        b = c
+    end loop
+    
+    println
 
 Oh, and one more thing... It's just a hobby, won’t be big and professional like python ;)
 
