@@ -6,7 +6,7 @@ I included folder with examples, so it should be easier to start.
 
 Functionality of the language is very limited for now, because I just started working on it, and it's my first language ;)
 
-Here's an example of calculating fibonacci numbers with it:
+Here's an example of calculating Fibonacci numbers with it:
 
     #!/usr/bin/lnx
     
